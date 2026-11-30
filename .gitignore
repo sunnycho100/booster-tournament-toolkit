@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+replays/
+review/
+rubric/
+scenes/
+patch/
+results/
+*.mp4
+labels.json
+cases.json

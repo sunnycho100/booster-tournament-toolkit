@@ -1,0 +1,16 @@
+Booster Tournament Toolkit
+Copyright (c) 2026 Sunghwan Cho
+
+This toolkit is built for Booster Champion, the humanoid robot soccer competition run by Booster Robotics
+(https://champion.booster.tech). Booster Champion, the Booster K1 robot, the official simulator, Booster Studio
+and the starter framework are Booster Robotics' work and are not included here.
+
+The replay tools read Booster Champion's public match API (https://api.booster.tech) and its public replay CDN
+(https://boosterbackend-cdn.booster.tech). No replay data is distributed with this toolkit; users fetch it
+themselves, subject to Booster Robotics' terms.
+
+The injector does not contain any part of Booster's simulator. It patches a copy of the simulator's game-control
+service that the user takes from their own installation. The surrogate's official-AI team runs Booster's official
+AI from the user's own Booster Studio installation and does not include it.
+
+The toolkit is an independent research project and is not affiliated with or endorsed by Booster Robotics.

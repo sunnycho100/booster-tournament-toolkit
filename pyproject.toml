@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "booster-tournament-toolkit"
+version = "0.1.0"
+description = "Replay, scenario, surrogate-sim and behaviour-testing tools for Booster Champion S2 3v3 humanoid soccer"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sunghwan Cho"}]
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib"]
+
+[project.scripts]
+btt = "btt.cli:main"
+
+[tool.setuptools]
+packages = ["btt", "btt.replay", "btt.replay.tests", "btt.injector", "btt.injector.tests",
+            "btt.surrogate", "btt.surrogate.tests", "btt.behaviour", "btt.behaviour.tests"]
+
+[tool.setuptools.package-dir]
+"btt" = "btt"
+"btt.replay" = "replay"
+"btt.injector" = "injector"
+"btt.surrogate" = "surrogate"
+"btt.behaviour" = "behaviour"
+
+[tool.setuptools.package-data]
+"btt.injector" = ["*.sh"]
+"btt.behaviour" = ["*.json"]
