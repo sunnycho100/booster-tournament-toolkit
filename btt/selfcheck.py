@@ -4,7 +4,7 @@ Each component has one test module, btt.<component>.tests.test_<component>."""
 import sys
 import unittest
 
-COMPONENTS = ('replay', 'injector', 'surrogate', 'behaviour')
+COMPONENTS = ('lens', 'rewind', 'pitch', 'grill')
 
 
 def main(argv=None):

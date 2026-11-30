@@ -16,16 +16,16 @@ dependencies = ["numpy", "matplotlib"]
 btt = "btt.cli:main"
 
 [tool.setuptools]
-packages = ["btt", "btt.replay", "btt.replay.tests", "btt.injector", "btt.injector.tests",
-            "btt.surrogate", "btt.surrogate.tests", "btt.behaviour", "btt.behaviour.tests"]
+packages = ["btt", "btt.lens", "btt.lens.tests", "btt.rewind", "btt.rewind.tests",
+            "btt.pitch", "btt.pitch.tests", "btt.grill", "btt.grill.tests"]
 
 [tool.setuptools.package-dir]
 "btt" = "btt"
-"btt.replay" = "replay"
-"btt.injector" = "injector"
-"btt.surrogate" = "surrogate"
-"btt.behaviour" = "behaviour"
+"btt.lens" = "lens"
+"btt.rewind" = "rewind"
+"btt.pitch" = "pitch"
+"btt.grill" = "grill"
 
 [tool.setuptools.package-data]
-"btt.injector" = ["*.sh"]
-"btt.behaviour" = ["*.json"]
+"btt.rewind" = ["*.sh"]
+"btt.grill" = ["*.json"]
